@@ -1,5 +1,1 @@
-* [Analyse]()
-* [Ontwerpen]()
-* [Bouwen]()
-* [Integreren]()
-* [Testen]()
+Dit is de wiki voor de leertaak connect-your-tribe-profile-card
