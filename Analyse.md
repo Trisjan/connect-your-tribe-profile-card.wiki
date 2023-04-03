@@ -17,7 +17,7 @@ De data voor deze opdracht is oorspronkelijk uit de [whoisfdnd API](https://whoi
 
 # Definition of Done
 De opdracht moet aan de volgende eisen voldoen wanneer deze klaar is:
-* [ ]  Je hebt je visitekaartje gemaakt met Node
-* [ ]  Je kaartje gebruikt gegevens uit de REST API op whois.fdnd.nl
-* [ ]  Je kaartje is gepubliceerd via cyclic.sh
-* [ ]  Het eindresultaat gedocumenteerd in de Readme aan de hand van de DLC
+* [x]  Je hebt je visitekaartje gemaakt met Node
+* [x]  Je kaartje gebruikt gegevens uit de REST API op whois.fdnd.nl
+* [x]  Je kaartje is gepubliceerd via cyclic.sh
+* [x]  Het eindresultaat gedocumenteerd in de Readme aan de hand van de DLC
