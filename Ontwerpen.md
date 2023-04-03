@@ -1,8 +1,5 @@
 Voor ik ben begonnen met coderen heb ik de volgende designs gemaakt
 
-# Schets
-
-
 # Figma
 Ik heb de volgende designs gemaakt in figma. Deze zijn ook [hier](https://www.figma.com/file/WT0UU7IX4uDTVXQMN17hQp/Visitekaartje-Trisjan-Sprint-7?node-id=0%3A1&t=gPqiWETIO7uwAW5X-1) digitaal te vinden.
 
